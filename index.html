@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <!-- Header Section -->
+        <div class="quiz-header">
+            <h2>JS Tech Quiz</h2>
+            <div class="timer">Time Left: <span id="time">10</span>s</div>
+        </div>
+
+        <!-- Question Box -->
+        <div id="quiz-box">
+            <h3 id="question-text">Question goes here...</h3>
+            <div id="options-container" class="options-grid">
+                <!-- Options JS se dynamically aayenge -->
+            </div>
+        </div>
+
+        <!-- Score / Result Box (Hidden by default) -->
+        <div id="result-box" class="hide">
+            <h2>Quiz Completed! 🎉</h2>
+            <p>Your Score: <span id="final-score">0</span> / <span id="total-questions">0</span></p>
+            <button id="restart-btn" onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
